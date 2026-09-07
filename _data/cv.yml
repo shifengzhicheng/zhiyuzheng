@@ -44,6 +44,30 @@ cv:
           - Participated in engineering and tooling work for integrated-circuit design software.
 
     Publications:
+      - title: "3D-Syn: 3D-aware Synthesis Flow for Heterogeneous LogicFolding 3D ICs"
+        authors:
+          - Zehao Yang
+          - Zhiyu Zheng
+          - Chang Meng
+          - Zhiang Wang
+          - Weikang Qian
+        publisher: ASP-DAC 2027
+        releaseDate: 2027-01-01
+        summary: Accepted for regular presentation at the 32nd Asia and South Pacific Design Automation Conference.
+
+      - title: "From Communities to Coordinates: Hierarchical Clustering–Guided Placement for Large-Scale FPGAs"
+        authors:
+          - Ke Li
+          - Pengju Zhang
+          - Zhiyu Zheng
+          - Yuhao Ren
+          - Keren Zhu
+          - Zhiang Wang
+          - Xuan Zeng
+        publisher: ASP-DAC 2027
+        releaseDate: 2027-01-01
+        summary: Accepted for regular presentation at the 32nd Asia and South Pacific Design Automation Conference.
+
       - title: "From Tool Invocation to Source-Mechanism Exploration: Protected White-Box DSE for Open-Source EDA"
         authors:
           - Zhiyu Zheng
