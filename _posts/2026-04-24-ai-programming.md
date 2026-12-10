@@ -2,7 +2,7 @@
 layout: post
 title: "From Traditional Programming to AI-Assisted Programming and Research"
 date: 2026-04-24 00:00:00 +0800
-description: "Reflections on moving from traditional programming toward AI-assisted programming and research."
+description: "关于从传统编程走向 AI 辅助编程与科研的一些思考。"
 tags:
   - ai-programming
   - research
