@@ -52,7 +52,8 @@ cv:
           - Zhiang Wang
           - Weikang Qian
         publisher: ASP-DAC 2027
-        releaseDate: 2027-01-01
+        releaseDate: 2027-01-28
+        url: "https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329788"
         summary: Accepted for regular presentation at the 32nd Asia and South Pacific Design Automation Conference.
 
       - title: "From Communities to Coordinates: Hierarchical Clustering–Guided Placement for Large-Scale FPGAs"
@@ -65,8 +66,28 @@ cv:
           - Zhiang Wang
           - Xuan Zeng
         publisher: ASP-DAC 2027
-        releaseDate: 2027-01-01
+        releaseDate: 2027-01-27
+        url: "https://easychair.org/smart-program/ASP-DAC2027/2027-01-27.html#talk:329749"
         summary: Accepted for regular presentation at the 32nd Asia and South Pacific Design Automation Conference.
+
+      - title: "Invited Paper: Toward Unified Open-source Implementation Platforms for 3D Integration Paradigms"
+        authors:
+          - Osama Hammad
+          - Junyeong Jang
+          - Arthur Koucher
+          - Jingzheng Li
+          - Matt Liberty
+          - Cho Moon
+          - Ioannis Savidis
+          - Deepashree Sengupta
+          - Yu Shao
+          - Zhiang Wang
+          - Zehao Yang
+          - Zhiyu Zheng
+        publisher: ICCAD 2026
+        releaseDate: 2026-11-08
+        url: https://vlsicad.ucsd.edu/Publications/Conferences/435/c435.pdf
+        summary: Invited paper; authors listed alphabetically by family name.
 
       - title: "From Tool Invocation to Source-Mechanism Exploration: Protected White-Box DSE for Open-Source EDA"
         authors:
@@ -77,17 +98,17 @@ cv:
         publisher: MLCAD 2026
         releaseDate: 2026-09-07
         url: https://arxiv.org/abs/2607.11294
-        summary: Accepted at the 8th ACM/IEEE International Symposium on Machine Learning for CAD.
+        summary: Conference paper at the 8th ACM/IEEE International Symposium on Machine Learning for CAD.
 
       - title: "Invited: Toward Sustainable and Transparent Benchmarking for Academic Physical Design Research"
         authors:
           - Liwen Jiang
-          - Andrew Kahng
+          - Andrew B. Kahng
           - Zhiang Wang
           - Zhiyu Zheng
         publisher: ISPD 2026
-        releaseDate: 2026-01-01
-        url: https://dl.acm.org/doi/10.1145/3764386.3779611
+        releaseDate: 2026-03-15
+        url: https://arxiv.org/abs/2601.17520
         summary: 
 
       - title: "CHIP-MAP: A Collaborative Optimization Framework for Macro Placement Using Large Language Models"
@@ -103,9 +124,22 @@ cv:
           - Zongwei Wang
           - Yimao Cai
         publisher: DATE 2026
-        releaseDate: 2026-01-01
+        releaseDate: 2026-04-20
         url: https://ieeexplore.ieee.org/document/11539734
         summary: 
+
+      - title: "Bridging the Initialization Gap: A Co-Optimization Framework for Mixed-Size Global Placement"
+        authors:
+          - Yuhao Ren
+          - Yiting Liu
+          - Yanfei Zhou
+          - Zhiyu Zheng
+          - Li Shang
+          - Fan Yang
+          - Zhiang Wang
+        publisher: arXiv (Preprint)
+        releaseDate: 2025-11-13
+        url: https://arxiv.org/abs/2511.10073
 
     Skills:
       - name: Programming
