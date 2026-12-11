@@ -164,43 +164,57 @@ cv:
 
     Projects:
       - name: TaiWei
-        summary: Reproducible 3D IC physical-design project line built around OpenROAD-based and hybrid research flows.
+        url: https://github.com/CODA-Team/TaiWei
+        summary: A collaborative 3D IC physical-design platform connecting technology enablement, implementation engines, and intelligent flow control.
         highlights:
-          - Benchmark-friendly experimentation
-          - Engineering rigor
-          - Open research artifacts
+          - F2F 3D implementation and system-technology co-optimization
+          - Integration of research synthesis and physical-design engines
+          - Tier-aware flow integration and reproducible evaluation
 
       - name: TaiWei-Pin-3D
-        summary: Pin-aware subproject within the TaiWei line for practical 3D implementation research.
+        url: https://github.com/CODA-Team/TaiWei-Pin-3D
+        summary: An end-to-end Pin-3D evaluation flow for homogeneous and heterogeneous face-to-face 3D ICs using OpenROAD or Cadence tools.
         highlights:
-          - 3D flow support
-          - Pin-aware implementation
-          - Practical research tooling
+          - Hybrid-bonding layer and tier-specific technology/library abstractions
+          - Tier-aware placement, staged CTS, and combined-stack routing
+          - RC calibration, stage interfaces, and structured metric export
 
       - name: ORFS-Research
-        summary: Research and benchmarking work built around the research-oriented OpenROAD-flow-scripts line.
+        url: https://github.com/ieee-ceda-datc/ORFS-Research
+        summary: Research flow infrastructure around OpenROAD-flow-scripts for tool integration and comparable RTL-to-GDS experiments.
         highlights:
-          - Reproducible RTL-to-GDS experimentation
-          - Research benchmarking
-          - Public ecosystem artifacts
+          - Research tool and flow integration
+          - 2D and 3D reference flows and stage-level metrics
+          - Reproducible benchmarking and regression testing
 
       - name: OpenROAD-Research
-        summary: OpenROAD-based research artifacts for physical design and 3D-flow experimentation.
+        url: https://github.com/ieee-ceda-datc/OpenROAD-Research
+        summary: Collaborative research codebase for physical-design engines and experimental algorithms built around OpenROAD.
         highlights:
-          - Physical-design research
-          - 3D-flow exploration
-          - Open tooling context
+          - Tier-aware engine integration and physical-design operations
+          - Research placement and partitioning modules
+          - Evaluation with ORFS-Research and TaiWei-Pin-3D
+
+      - name: Agentic OpenROAD
+        url: https://github.com/yuan-fd/ReviewDSE-Artifact-Evaluation
+        summary: LLM-assisted physical-design research spanning flow parameter tuning and protected source-level exploration of EDA algorithms.
+        highlights:
+          - TaiWei-flow-Agent integration with Pin-3D
+          - ReviewDSE for OpenROAD detailed placement (MLCAD 2026)
+          - Public artifact, pinned toolchain, and reproduction workflows
 
       - name: Fudan_Digital_EDA
-        summary: Digital IC CAD and HLS-style implementation work covering IR parsing, CFG and DFG construction, scheduling, binding, and RTL generation.
+        url: https://github.com/shifengzhicheng/Fudan_Digital_EDA
+        summary: Undergraduate team project implementing a C++ high-level synthesis tool for a restricted intermediate representation.
         highlights:
-          - IR parsing
-          - Scheduling and binding
-          - RTL and Verilog generation
+          - Control-flow and data-flow graph construction
+          - Resource-constrained scheduling and register/operation binding
+          - Finite-state machine and Verilog generation with simulation test cases
 
       - name: FUDAN_ANALOG_EDA_MATLAB_SPICE
-        summary: MATLAB-based SPICE-like simulator supporting DC, transient, AC, pole-zero, and shooting-method analysis.
+        url: https://github.com/shifengzhicheng/FUDAN_ANALOG_EDA_MATLAB_SPICE
+        summary: Undergraduate team project implementing a MATLAB SPICE-like circuit simulator for simplified device models.
         highlights:
-          - DC and transient analysis
-          - AC and pole-zero analysis
-          - Shooting-method support
+          - Netlist parsing and modified nodal analysis
+          - DC, AC, transient, pole-zero, and periodic steady-state analysis
+          - Comparison of numerical results with HSPICE

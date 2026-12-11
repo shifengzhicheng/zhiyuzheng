@@ -8,5 +8,7 @@ github_repos:
   - CODA-Team/TaiWei-Pin-3D
   - ieee-ceda-datc/ORFS-Research
   - ieee-ceda-datc/OpenROAD-Research
+  - CODA-Team/TaiWei-flow-Agent
+  - yuan-fd/ReviewDSE-Artifact-Evaluation
   - shifengzhicheng/Fudan_Digital_EDA
   - shifengzhicheng/FUDAN_ANALOG_EDA_MATLAB_SPICE
