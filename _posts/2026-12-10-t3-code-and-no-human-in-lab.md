@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "T3 Code and No Human In Lab"
+title: "实验室已经没有人类了"
 date: 2026-12-10 00:00:00 +0800
-description: "关于用 T3 Code 串联多 Agent 与跨设备工作流，以及对 No Human In Lab 的一些思考。"
+description: "用 T3 Code 串联多 Agent 与跨设备工作流"
 tags:
   - ai-programming
   - research
