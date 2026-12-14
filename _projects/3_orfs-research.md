@@ -13,9 +13,11 @@ For a new physical-design algorithm, an isolated metric improvement is often ins
 
 ## Research infrastructure
 
-- **Common flow and tool environment:** coordinate research versions of OpenROAD, synthesis tools, technology enablements, and the scripts that connect them.
+- **Common flow and tool environment:** pin research versions of OpenROAD, synthesis tools, and technology enablements, and maintain the scripts that connect them.
 - **3D and agentic flows:** the repository documents the Pin3DFlow and ORFS-Agent research components, providing infrastructure for new physical-design methods and flow-level parameter exploration.
-- **Reproducible benchmarking:** maintain design configurations, stage checkpoints, and structured reports to support comparable experiments. Research contributions are accompanied by regression checks and the project's Developer Certificate of Origin (DCO) contribution process.
+- **Reproducible benchmarking:** maintain design configurations, stage checkpoints, and structured reports to support comparable experiments. Contributions go through regression checks and require Developer Certificate of Origin (DCO) sign-off.
+
+{% include figure.liquid path="assets/img/projects/orfs-flow.png" alt="ORFS flow diagram with synthesis, floorplan, placement, clock-tree synthesis, routing, and finish stages, including sub-steps such as automatic partitioning, IO placement, PDN generation, resizing and buffering, and detailed placement" class="img-fluid rounded bg-white d-block mx-auto" zoomable=true caption="RTL-to-GDSII stages run by ORFS-Research: synthesis, floorplan, placement, clock-tree synthesis, routing, and finish, with automatic partitioning available in the floorplan stage (source: project documentation)." %}
 
 The ISPD 2026 RosettaStone 2.0 work describes how this infrastructure supports comparable 2D and F2F 3D RTL-to-GDS reference flows, with stage-level logging and the METRICS2.1 convention used for quality-of-results (QoR) and runtime evaluation.
 

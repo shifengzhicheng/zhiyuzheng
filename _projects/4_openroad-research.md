@@ -19,7 +19,7 @@ Its goal is to maintain accessible implementations of academic algorithms, inclu
 
 ## My contributions
 
-My work focuses on the engine-side changes needed to make 3D flows function reliably, including tier-aware handling of inactive instances in placement checks, connectivity-preserving cross-tier operations, power-network integration, and [adding research DPO and chiplet-partitioning modules back into the tool integration](https://github.com/ieee-ceda-datc/OpenROAD-Research/commit/5a65f91bb).
+My work focuses on the engine-side changes needed to make 3D flows function reliably, including tier-aware handling of inactive instances in placement checks, connectivity-preserving cross-tier operations, power-network integration, and [adding research DPO and chiplet-partitioning modules into the tool integration](https://github.com/ieee-ceda-datc/OpenROAD-Research/commit/5a65f91bb).
 
 I evaluate these changes in the context of [ORFS-Research]({{ '/projects/3_orfs-research/' | relative_url }}) and [TaiWei-Pin-3D]({{ '/projects/2_taiwei-pin-3d/' | relative_url }}), where the same flow can exercise the downstream design stages. My related work on [Agentic OpenROAD]({{ '/projects/7_agentic-openroad/' | relative_url }}) investigates how agents can explore the implementation of physical-design algorithms at the source-code level.
 

@@ -15,11 +15,11 @@ In a face-to-face (F2F) stacked IC, tier assignment affects the available cell l
 
 The platform is organized around three research directions:
 
-- **Technology enablement and STCO:** tier-specific technology and cell-library abstractions, hybrid-bonding interconnect models, and design foundations that account for physical implementation constraints.
+- **Technology enablement and STCO:** providing tier-specific technology and cell-library abstractions, hybrid-bonding interconnect models, and design foundations that account for physical implementation constraints.
 - **Physical-design engines:** integrating synthesis, tier partitioning, placement, clock-tree synthesis, routing, and extraction, with a path toward native 3D optimization.
 - **Intelligent flow control:** using design reports and structured metrics as feedback for agent-assisted analysis, parameter exploration, and optimization.
 
-{% include figure.liquid path="assets/img/projects/taiwei-architecture.png" alt="TaiWei research platform architecture connecting technology enablement, 3D implementation, and intelligent control" class="img-fluid rounded bg-white d-block mx-auto" avoid_scaling=true zoomable=true caption="The TaiWei platform architecture, from the public project README. The three parts represent the broader research program and its integration goals." %}
+{% include figure.liquid path="assets/img/projects/taiwei-architecture.png" alt="TaiWei research platform architecture connecting technology enablement, 3D implementation, and intelligent control" class="img-fluid rounded bg-white d-block mx-auto" zoomable=true caption="The TaiWei platform architecture, from the public project README. The three parts represent the broader research program and its integration goals." %}
 
 ## Public implementation
 
@@ -29,7 +29,9 @@ The TaiWei repository brings together several complementary projects:
 - [ORFS-Research]({{ '/projects/3_orfs-research/' | relative_url }}) and [OpenROAD-Research]({{ '/projects/4_openroad-research/' | relative_url }}): the flow and algorithm development infrastructure.
 - [TaiWei-flow-Agent](https://github.com/CODA-Team/TaiWei-flow-Agent): the optional agent-based flow optimization component.
 
-The public `integration/2610` branch also brings coarse-grained 3D synthesis, true-3D detailed placement, and true-3D clock-tree synthesis into the integration effort. These stages use pinned research tool versions and opt-in flow targets; the 3D-Syn synthesis path additionally requires Cadence Genus.
+The current public integration branch (`integration/2610`) also brings coarse-grained 3D synthesis, true-3D detailed placement, and true-3D clock-tree synthesis into the integration effort. These stages use pinned research tool versions and opt-in flow targets; the 3D-Syn synthesis path additionally requires Cadence Genus.
+
+## My contributions
 
 My work on TaiWei focuses on the 3D backend, including tier-aware flow integration, stage interfaces, tool compatibility, evaluation, and the connection between research algorithms and complete implementation runs.
 
