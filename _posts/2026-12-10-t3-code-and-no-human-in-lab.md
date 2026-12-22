@@ -2,7 +2,7 @@
 layout: post
 title: "实验室已经没有人类了"
 date: 2026-12-10 00:00:00 +0800
-last_modified_at: 2026-12-21 19:10:00 +0800
+last_modified_at: 2026-12-21 22:50:00 +0800
 description: "用 T3 Code 串联多 Agent 与跨设备工作流"
 tags:
   - ai-programming
@@ -99,6 +99,6 @@ AI 能帮我把代码改好、把实验跑通，却替不了现实中触手可�
 
 ---
 
-附一份给组里同学用的《多设备 Agent 配置手册》。感兴趣的话，倒也不用像我一样凑齐这么多台电脑。可以先从两台试起，在自己的电脑上派任务，让工位上的 Agent 去连实验室的服务器，服务器上不用另外装 Agent。
+附一份给组里同学用的《多设备 Agent 配置手册》。感兴趣的话，倒也不用像我一样凑齐这么多台电脑。可以先从两台试起，在自己的电脑上派任务，让工位上的 Agent 去连实验室的服务器。要是组里允许，也可以像我一样，给服务器单独安排一个 Agent。
 
 [在线阅读]({{ '/assets/files/T3-Lab.html' | relative_url }}) · <a href="{{ '/assets/files/T3-Lab.html' | relative_url }}" download="T3-Lab.html">下载 T3-Lab.html</a>
