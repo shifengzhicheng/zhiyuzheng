@@ -108,8 +108,8 @@ cv:
           - Zhiyu Zheng
         publisher: ISPD 2026
         releaseDate: 2026-03-15
-        url: https://arxiv.org/abs/2601.17520
-        summary: 
+        url: https://doi.org/10.1145/3764386.3779611
+        summary: Invited paper at the 2026 International Symposium on Physical Design.
 
       - title: "CHIP-MAP: A Collaborative Optimization Framework for Macro Placement Using Large Language Models"
         authors:
@@ -126,7 +126,7 @@ cv:
         publisher: DATE 2026
         releaseDate: 2026-04-20
         url: https://ieeexplore.ieee.org/document/11539734
-        summary: 
+        summary: Conference paper at the 2026 Design, Automation & Test in Europe Conference.
 
       - title: "Bridging the Initialization Gap: A Co-Optimization Framework for Mixed-Size Global Placement"
         authors:

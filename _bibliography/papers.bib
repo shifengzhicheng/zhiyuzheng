@@ -8,7 +8,10 @@
   author            = {Yang, Zehao and Zheng, Zhiyu and Meng, Chang and Wang, Zhiang and Qian, Weikang},
   booktitle         = {Proceedings of the 32nd Asia and South Pacific Design Automation Conference},
   year              = {2027},
+  month             = jan,
+  location          = {Tokyo, Japan},
   note              = {Accepted},
+  abstract          = {Heterogeneous LogicFolding three-dimensional (3D) ICs vertically stack logic tiers of different technology nodes. They require electronic design automation (EDA) tools to be 3D-aware across different design stages. However, existing 3D IC flows perform logic synthesis before tier partitioning. This makes logic synthesis unaware of both tier-specific technology characteristics and cross-tier interconnect costs. As a result, there is a significant gap between logic synthesis and the final 3D physical implementation. In this paper, we propose 3D-Syn, the first 3D-aware Synthesis flow for heterogeneous LogicFolding 3D ICs. 3D-Syn first constructs a coarse-grained netlist for tier partitioning. Since the flow needs to know the area of each coarse-grained unit under each tier's technology library, we propose a graph neural network-based method to estimate its post-route area. Based on the partitioning results, 3D-Syn synthesizes each tier using its corresponding library while considering cross-tier interconnect delay. Experimental results show that 3D-Syn improves post-route power, performance and area (PPA) over the conventional synthesis-first flow.},
   url               = {https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329788},
   html              = {https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329788},
   selected          = {true}
@@ -21,7 +24,10 @@
   author            = {Li, Ke and Zhang, Pengju and Zheng, Zhiyu and Ren, Yuhao and Zhu, Keren and Wang, Zhiang and Zeng, Xuan},
   booktitle         = {Proceedings of the 32nd Asia and South Pacific Design Automation Conference},
   year              = {2027},
+  month             = jan,
+  location          = {Tokyo, Japan},
   note              = {Accepted},
+  abstract          = {Analytical FPGA placers often begin without explicitly exploiting the modular structure of the netlist, forcing early optimization to recover large-scale spatial organization. We propose a topology-guided placement framework whose core mechanism physically instantiates a two-level netlist hierarchy as continuous initial coordinates. The hierarchy is placed as utilization-aware virtual clusters on a fixed-terminal-aware coarse hypergraph and reconstructed as native primitive coordinates through controlled truncated-Rayleigh scattering. No hard cluster region persists: original cells, resource types, connectivity, and architectural constraints are restored before cell-level optimization. An optional finite-horizon net-weighting mechanism preserves the structural prior during early placement and anneals back to the original objective. On ISPD 2016 benchmarks, the method reduces detailed-placement HPWL and routed wirelength by 3.63\% and 3.46\% relative to the matched DREAMPlaceFPGA+OpenPARF flow, while reducing end-to-end runtime by 15.9\% and cell-level global-placement iterations by 55.95\%. A six-seed full-flow study, rerunning the complete pipeline for each seed, yields suite-level mean gaps of -2.95\%/-2.35\% for HPWL/routed wirelength, with across-design standard deviations of 2.06\%/1.80\%. With a commercial placer on five proprietary designs, the same coordinate path reduces HPWL, end-to-end runtime, and global-placement iterations by 6.65\%, 9.93\%, and 44.71\%, demonstrating cross-engine portability with all front-end overhead included.},
   url               = {https://easychair.org/smart-program/ASP-DAC2027/2027-01-27.html#talk:329749},
   html              = {https://easychair.org/smart-program/ASP-DAC2027/2027-01-27.html#talk:329749},
   selected          = {true}
@@ -34,11 +40,16 @@
   author            = {Hammad, Osama and Jang, Junyeong and Koucher, Arthur and Li, Jingzheng and Liberty, Matt and Moon, Cho and Savidis, Ioannis and Sengupta, Deepashree and Shao, Yu and Wang, Zhiang and Yang, Zehao and Zheng, Zhiyu},
   booktitle         = {Proceedings of the 2026 IEEE/ACM International Conference on Computer-Aided Design},
   year              = {2026},
+  month             = nov,
+  location          = {San Jose, CA, USA},
   publisher         = {ACM},
   numpages          = {9},
+  doi               = {10.1145/3831252.3845863},
   note              = {Authors listed alphabetically by family name},
+  abstract          = {Three-dimensional (3D) integration is evolving along different technology paths, from chiplet- and interposer-based systems to fine-grained logic-folding face-to-face (F2F) integrated circuits (ICs). These two paradigms introduce different physical design problems and therefore require different implementation flows. This paper describes open-source implementation efforts for both. For chiplet-based designs, we develop a 3Dblox-based flow that supports native multi-die representation, cross-die analysis, chiplet partitioning, bump escape routing and programmable-interposer routing. For logic-folding F2F designs, we describe ongoing research efforts toward an integrated native F2F 3D implementation flow spanning three-dimensional-aware synthesis, tier partitioning and global placement, hybrid bonding terminal (HBT) assignment, timing-driven detailed placement, clock tree synthesis, and native three-dimensional global routing. Together, these efforts illustrate how the OpenROAD infrastructure can support physical implementation across different forms of three-dimensional integration. We further discuss the remaining challenges toward practical design closure. Our goal is to move from fragmented solutions toward a coherent and extensible foundation for 3D IC and advanced packaging design.},
   url               = {https://vlsicad.ucsd.edu/Publications/Conferences/435/c435.pdf},
   pdf               = {https://vlsicad.ucsd.edu/Publications/Conferences/435/c435.pdf},
+  slides            = {https://vlsicad.ucsd.edu/Publications/Conferences/435/c435.pptx},
   selected          = {true}
 }
 
@@ -49,9 +60,13 @@
   author            = {Zheng, Zhiyu and Du, Yiming and Wang, Ziyi and Wang, Zhiang},
   booktitle         = {Proceedings of the 8th ACM/IEEE International Symposium on Machine Learning for CAD},
   year              = {2026},
+  month             = sep,
+  location          = {Jeju Island, Republic of Korea},
   publisher         = {ACM},
   numpages          = {9},
+  doi               = {10.1145/3831599.3840341},
   arxiv             = {2607.11294},
+  abstract          = {Open-source EDA tools allow design-space exploration (DSE) to move beyond public knobs and into bounded source-level mechanisms inside staged optimizers. We present ReviewDSE, a protected white-box DSE framework that explores such mechanisms for a target design. ReviewDSE evaluates complete source candidates under a protected evaluator and records reusable search knowledge as reviewed mechanism-level evidence. It first constructs method evidence and source-start branches from calibration designs, then uses these fixed warm-start products to initialize target-case exploration under Teacher review and full-flow validation. We instantiate ReviewDSE on OpenROAD detailed placement as a representative staged open-source EDA optimizer. Across nine target tasks, ReviewDSE reduces final post-DPL half-perimeter wirelength (HPWL) by 1.78\% on average under a 2x runtime gate, compared with 0.38\% for public-knob black-box DSE. A runtime-aware ReviewDSE selection retains a 1.68\% reduction at 1.11x runtime, and full-flow review exposes stage-composability failures while source-mechanism exploration repairs hard cut-row legality failures.},
   url               = {https://arxiv.org/abs/2607.11294},
   html              = {https://arxiv.org/html/2607.11294},
   pdf               = {https://arxiv.org/pdf/2607.11294},
@@ -67,13 +82,17 @@
   author            = {Jiang, Liwen and Kahng, Andrew B. and Wang, Zhiang and Zheng, Zhiyu},
   booktitle         = {Proceedings of the 2026 International Symposium on Physical Design},
   year              = {2026},
+  month             = mar,
+  location          = {Bonn, Germany},
   publisher         = {ACM},
   pages             = {245--253},
   doi               = {10.1145/3764386.3779611},
   arxiv             = {2601.17520},
+  abstract          = {This paper presents RosettaStone 2.0, an open benchmark translation and evaluation framework built on OpenROAD-Research. RosettaStone 2.0 provides complete RTL-to-GDS reference flows for both conventional 2D designs and Pin-3D-style face-to-face (F2F) hybrid-bonded 3D designs, enabling rigorous apples-to-apples comparison across planar and three-dimensional implementation settings. The framework is integrated within OpenROAD-flow-scripts (ORFS)-Research; it incorporates continuous integration (CI)-based regression testing and provides a standardized evaluation pipeline based on the METRICS2.1 convention, with structured logs and reports generated by ORFS-Research. To support transparent and reproducible research, RosettaStone 2.0 further provides a community-facing leaderboard, which is governed by verified pull requests and enforced through Developer Certificate of Origin (DCO) compliance.},
   url               = {https://doi.org/10.1145/3764386.3779611},
   html              = {https://arxiv.org/html/2601.17520},
   pdf               = {https://vlsicad.ucsd.edu/Publications/Conferences/424/c424.pdf},
+  slides            = {https://vlsicad.ucsd.edu/Publications/Conferences/424/c424.pptx},
   selected          = {true}
 }
 
@@ -84,9 +103,12 @@
   author            = {Du, Yiming and Yan, Renye and Yang, Yunfan and Qu, Frank and Tan, Jiajun and Zheng, Zhiyu and Gan, Yiming and Liang, Ling and Wang, Zongwei and Cai, Yimao},
   booktitle         = {2026 Design, Automation \& Test in Europe Conference (DATE)},
   year              = {2026},
+  month             = apr,
+  location          = {Verona, Italy},
   publisher         = {IEEE},
   pages             = {1--7},
   doi               = {10.23919/date69613.2026.11539734},
+  abstract          = {As integrated circuits continue to grow in both scale and complexity, macro placement plays a critical role in physical design, directly affecting chip-level performance, power, and area (PPA). Traditional macro placement methods, such as simulated annealing, analytical optimization, and reinforcement learning, face limitations including slow convergence, heavy dependence on large datasets, and over-reliance on intermediate PPA indicators rather than final PPA. Large language models (LLMs) offer strong generative power and semantic reasoning that can potentially automate macro layout tasks while addressing the aforementioned problems in traditional methods, but their limited understanding of layout rules and lack of iterative, feedback-driven refinement make direct application challenging. To address this, we propose CHIP-MAP, a macro placement framework based on multi-agent collaboration and feedback-driven optimization. Furthermore, we introduce two innovative tools: the Module Link Weight Analyzer (MWA) and the Standard Cell Usability Score (SCUS), which are designed to guide fine-grained layout refinement. We evaluate CHIP-MAP on five benchmarks ranging from low-power cores to large multi-core processors implemented at 130nm and 45nm technology nodes. Results show that it achieves up to 1.5\% area reduction and an average repair of 61.6\% of total negative slack (TNS), while also reducing wirelength and improving timing.},
   url               = {https://ieeexplore.ieee.org/document/11539734},
   html              = {https://ieeexplore.ieee.org/document/11539734},
   selected          = {true}
@@ -99,10 +121,12 @@
   author            = {Ren, Yuhao and Liu, Yiting and Zhou, Yanfei and Zheng, Zhiyu and Shang, Li and Yang, Fan and Wang, Zhiang},
   journal           = {arXiv preprint arXiv:2511.10073},
   year              = {2025},
+  month             = nov,
   doi               = {10.48550/arXiv.2511.10073},
   arxiv             = {2511.10073},
+  abstract          = {Global placement is a critical step with high computational complexity in VLSI physical design. Modern analytical placers formulate the placement problem as a nonlinear optimization, where initialization strongly affects both convergence behavior and final placement quality. However, existing initialization methods exhibit a trade-off: area-aware initializers account for cell areas but are computationally expensive and can dominate total runtime, while fast point-based initializers ignore cell area, leading to a modeling gap that impairs convergence and solution quality. We propose a lightweight co-optimization framework that bridges this initialization gap through two strategies. First, an area-hint refinement initializer incorporates heuristic cell area information into a signed graph signal by augmenting the netlist graph with virtual nodes and negative-weight edges, yielding an area-aware and spectrally smooth placement initialization. Second, a macro-schedule placement procedure progressively restores area constraints, enabling a smooth transition from the refined initializer to the full area-aware objective and producing high-quality placement results. We evaluate the framework on macro-heavy ISPD2005 academic benchmarks and two real-world industrial designs across two technology nodes (12 cases in total). Experimental results show that our method consistently improves half-perimeter wirelength (HPWL) over point-based initializers in 11 out of 12 cases, achieving up to 2.2\% HPWL reduction, while running approximately 100 times faster than the state-of-the-art area-aware initializer.},
   url               = {https://arxiv.org/abs/2511.10073},
   html              = {https://arxiv.org/html/2511.10073},
   pdf               = {https://arxiv.org/pdf/2511.10073},
-  selected          = {false}
+  selected          = {true}
 }
