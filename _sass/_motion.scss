@@ -1,0 +1,283 @@
+/*******************************************************************************
+ * Restrained visual polish and motion scale (inspired by CODA-PD design system)
+ ******************************************************************************/
+
+:root {
+  --dur-1: 120ms;
+  --dur-2: 220ms;
+  --dur-3: 460ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: var(--dur-2);
+    animation-timing-function: var(--ease-out);
+  }
+}
+
+// Clear keyboard focus indicator using the active theme accent
+:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
+// Navbar subtle hover and underline transitions
+.navbar.navbar-light .navbar-nav .nav-item .nav-link {
+  position: relative;
+  transition: color var(--dur-1) var(--ease-out);
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 0.2rem;
+    height: 1.5px;
+    background-color: var(--global-theme-color);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform var(--dur-2) var(--ease-out);
+  }
+
+  &:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link::after {
+  transform: scaleX(1);
+}
+
+@media (max-width: 575.98px) {
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link::after {
+    display: none;
+  }
+}
+
+// Body links keep a restrained baseline underline so color is not the only cue
+.about-page .clearfix p a,
+.about-page .clearfix li a,
+.about-page .more-info a,
+.about-page .news-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--global-theme-color) 36%, transparent);
+  text-underline-offset: 0.2em;
+  transition:
+    text-decoration-color var(--dur-2) var(--ease-out),
+    color var(--dur-2) var(--ease-out);
+
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+// Homepage header, profile, and section headings
+.about-page .post-header {
+  margin-bottom: 1.5rem;
+
+  .desc {
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+    color: var(--global-text-color-light);
+    line-height: 1.65;
+  }
+}
+
+.about-page .profile {
+  figure {
+    margin-bottom: 0.65rem;
+  }
+
+  .more-info {
+    color: var(--global-text-color-light);
+    font-size: 0.8rem;
+    line-height: 1.55;
+
+    p {
+      display: block;
+      color: inherit;
+    }
+  }
+}
+
+.about-page .clearfix > h2,
+.about-page h2.home-section-heading {
+  position: relative;
+  display: flow-root;
+  margin-top: 2.35rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  font-size: 1.5rem;
+  letter-spacing: -0.015em;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 3rem;
+    height: 2px;
+    background-color: var(--global-theme-color);
+    transition: width var(--dur-2) var(--ease-out);
+  }
+}
+
+.about-page h2.home-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+
+  a.home-section-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--dur-1) var(--ease-out);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  a.home-section-more {
+    flex-shrink: 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--global-theme-color);
+    text-decoration: none;
+    transition: color var(--dur-1) var(--ease-out);
+
+    .more-arrow {
+      display: inline-block;
+      margin-left: 0.15rem;
+      transition: transform var(--dur-2) var(--ease-out);
+    }
+
+    &:hover .more-arrow {
+      transform: translateX(3px);
+    }
+  }
+
+  &:has(a:hover)::after {
+    width: 4.25rem;
+  }
+}
+
+// Refined publication row separators and tactile button feedback
+.about-page .publications ol.bibliography > li {
+  padding-bottom: 1.1rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+}
+
+.publications ol.bibliography li .links a.btn {
+  transition:
+    color var(--dur-1) var(--ease-out),
+    border-color var(--dur-1) var(--ease-out),
+    background-color var(--dur-1) var(--ease-out),
+    transform var(--dur-1) var(--ease-out);
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// Gentle hover lift on project cards and contact icons
+.projects .card.hoverable {
+  transition:
+    transform var(--dur-2) var(--ease-out),
+    box-shadow var(--dur-2) var(--ease-out),
+    border-color var(--dur-2) var(--ease-out);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.about-page .about-contact-icons a,
+.about-page .wechat-toggle {
+  display: inline-flex;
+  transition: transform var(--dur-2) var(--ease-out);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+// Progressive scroll reveal: content is only hidden once JS attaches data-reveal
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity var(--dur-3) var(--ease-out),
+    transform var(--dur-3) var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+[data-reveal-group] > [data-reveal]:nth-child(2) {
+  --reveal-delay: 45ms;
+}
+[data-reveal-group] > [data-reveal]:nth-child(3) {
+  --reveal-delay: 90ms;
+}
+[data-reveal-group] > [data-reveal]:nth-child(4) {
+  --reveal-delay: 135ms;
+}
+[data-reveal-group] > [data-reveal]:nth-child(n + 5) {
+  --reveal-delay: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

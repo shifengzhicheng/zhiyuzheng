@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post about-page">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
@@ -50,16 +50,18 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+      <h2 class="home-section-heading">
+        <a class="home-section-link" href="{{ '/publications/' | relative_url }}">Selected Publications</a>
+        <a class="home-section-more" href="{{ '/publications/' | relative_url }}">All publications <span class="more-arrow" aria-hidden="true">&rarr;</span></a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+      <h2 class="home-section-heading">
+        <a class="home-section-link" href="{{ '/blog/' | relative_url }}">Latest Posts</a>
+        <a class="home-section-more" href="{{ '/blog/' | relative_url }}">All posts <span class="more-arrow" aria-hidden="true">&rarr;</span></a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
