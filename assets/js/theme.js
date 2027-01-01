@@ -25,7 +25,11 @@ let setThemeSetting = (themeSetting) => {
 let applyTheme = () => {
   let theme = determineComputedTheme();
 
-  transTheme();
+  // Avoid overriding list reveals with a page-wide transition at startup.
+  const previous = document.documentElement.getAttribute("data-theme");
+  if (previous && previous !== theme && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    transTheme();
+  }
   setHighlight(theme);
   setGiscusTheme(theme);
   setSearchTheme(theme);

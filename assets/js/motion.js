@@ -16,9 +16,9 @@
   }
 
   var groups = [
-    ".about-page .publications ol.bibliography",
-    ".about-page .news tbody",
-    ".projects .row",
+    ".publications ol.bibliography",
+    ".news tbody",
+    ".projects > .container > .row",
     ".post-list",
   ];
   var singles = [".about-page .social"];

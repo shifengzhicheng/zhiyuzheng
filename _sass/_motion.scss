@@ -177,7 +177,7 @@ html {
 }
 
 // Refined publication row separators and tactile button feedback
-.about-page .publications ol.bibliography > li {
+.publications ol.bibliography > li {
   padding-bottom: 1.1rem;
   margin-bottom: 1.15rem;
   border-bottom: 1px solid var(--global-divider-color);
@@ -227,19 +227,25 @@ html {
   }
 }
 
-// Progressive scroll reveal: content is only hidden once JS attaches data-reveal
-.js [data-reveal] {
-  opacity: 0;
-  transform: translateY(10px);
-  transition:
-    opacity var(--dur-3) var(--ease-out),
-    transform var(--dur-3) var(--ease-out);
-  transition-delay: var(--reveal-delay, 0ms);
+// Leave print, keyboard focus and reduced-motion content visible immediately.
+@media screen and (prefers-reduced-motion: no-preference) {
+  .js [data-reveal]:not(.is-revealed):not(:focus-within) {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  .js [data-reveal].is-revealed {
+    transition:
+      opacity var(--dur-3) var(--ease-out),
+      transform var(--dur-3) var(--ease-out);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
 }
 
-.js [data-reveal].is-revealed {
-  opacity: 1;
-  transform: none;
+@media print, (prefers-reduced-motion: reduce) {
+  .js [data-reveal] {
+    transition: none !important;
+  }
 }
 
 [data-reveal-group] > [data-reveal]:nth-child(2) {
@@ -264,12 +270,6 @@ html {
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
-  }
-
-  .js [data-reveal] {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
 
   *,
