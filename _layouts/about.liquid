@@ -27,8 +27,9 @@ layout: default
           {% endif %}
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
       30vw, 95vw"{% endcapture %}
+          {% assign profile_alt = page.profile.alt | default: 'Portrait of Zhiyu Zheng' %}
           {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_alt
             cache_bust=true
           %}
         {% endif %}
@@ -66,9 +67,30 @@ layout: default
       {% include latest_posts.liquid %}
     {% endif %}
 
-    <!-- Social -->
+    <!-- Contact -->
     {% if page.social %}
       <div class="social">
+        <h2 class="home-section-heading">
+          <span class="home-section-link">Contact</span>
+        </h2>
+
+        <ul class="about-contact-details">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:zyzheng24@m.fudan.edu.cn">zyzheng24@m.fudan.edu.cn</a>
+            <span class="contact-sep" aria-hidden="true">·</span>
+            <a href="mailto:zhiyuzheng7@gmail.com">zhiyuzheng7@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">ORCID</span>
+            <a href="https://orcid.org/0009-0004-4026-7057">0009-0004-4026-7057</a>
+          </li>
+          <li>
+            <span class="contact-label">Zhihu</span>
+            <a href="https://www.zhihu.com/people/secret-base-80">secret-base-80</a>
+          </li>
+        </ul>
+
         <div class="contact-icons about-contact-icons">
           {% social_links %}
           <button
@@ -79,7 +101,7 @@ layout: default
             aria-controls="wechat-panel"
             aria-label="Toggle WeChat QR code"
           >
-            <i class="fa-solid fa-square-rss" aria-hidden="true"></i>
+            <i class="fa-brands fa-weixin" aria-hidden="true"></i>
           </button>
         </div>
 
@@ -95,133 +117,6 @@ layout: default
           {{ site.contact_note }}
         </div>
       </div>
-
-      <style>
-        .about-contact-icons {
-          align-items: center;
-          gap: 0.35rem;
-        }
-
-        .wechat-toggle {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          width: 3.5rem;
-          height: 4rem;
-          padding: 0;
-          border: 0;
-          background: transparent;
-          color: inherit;
-          cursor: pointer;
-          transition: all 0.2s ease-in-out;
-        }
-
-        .wechat-toggle i {
-          font-size: 4rem;
-          line-height: 1;
-        }
-
-        .wechat-toggle i::before {
-          color: var(--global-text-color);
-          transition: all 0.2s ease-in-out;
-        }
-
-        .wechat-toggle:hover {
-          text-decoration: none;
-        }
-
-        .wechat-toggle:hover i::before,
-        .wechat-toggle[aria-expanded='true'] i::before {
-          color: var(--global-theme-color);
-        }
-
-        .wechat-toggle:focus-visible {
-          outline: 2px solid var(--global-theme-color);
-          outline-offset: 3px;
-          border-radius: 6px;
-        }
-
-        .wechat-panel {
-          max-height: 0;
-          opacity: 0;
-          overflow: hidden;
-          transform: translateY(-0.35rem);
-          transition:
-            max-height 0.28s ease,
-            opacity 0.24s ease,
-            transform 0.24s ease,
-            margin-top 0.24s ease;
-          margin-top: 0;
-        }
-
-        .wechat-panel.is-open {
-          max-height: 420px;
-          opacity: 1;
-          transform: translateY(0);
-          margin-top: 0.9rem;
-        }
-
-        .wechat-panel-inner {
-          width: min(280px, 100%);
-          margin: 0 auto;
-          text-align: center;
-          padding: 1rem 1rem 0.9rem;
-          border: 1px solid rgba(127, 127, 127, 0.18);
-          border-radius: 14px;
-          background: rgba(127, 127, 127, 0.04);
-        }
-
-        .wechat-panel-inner h3 {
-          margin-bottom: 0.35rem;
-          font-size: 1rem;
-        }
-
-        .wechat-panel-inner p {
-          margin-bottom: 0.8rem;
-          font-size: 0.92rem;
-        }
-
-        .wechat-panel-inner img {
-          width: min(220px, 100%);
-          height: auto;
-          border-radius: 10px;
-        }
-      </style>
-
-      <script>
-        document.addEventListener('DOMContentLoaded', function () {
-          var toggle = document.getElementById('wechat-toggle');
-          var panel = document.getElementById('wechat-panel');
-
-          if (!toggle || !panel) return;
-
-          var setExpanded = function (expanded) {
-            toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-
-            if (expanded) {
-              panel.hidden = false;
-              requestAnimationFrame(function () {
-                panel.classList.add('is-open');
-                setTimeout(function () {
-                  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-                }, 160);
-              });
-            } else {
-              panel.classList.remove('is-open');
-              window.setTimeout(function () {
-                if (!panel.classList.contains('is-open')) {
-                  panel.hidden = true;
-                }
-              }, 280);
-            }
-          };
-
-          toggle.addEventListener('click', function () {
-            var expanded = toggle.getAttribute('aria-expanded') === 'true';
-            setExpanded(!expanded);
-          });
-        });
-      </script>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

@@ -9,12 +9,12 @@ subtitle: >
 profile:
   align: right
   image: personal_picture.jpg
+  alt: Portrait of Zhiyu Zheng
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>College of Integrated Circuits and Micro-Nano Electronics (ICMNE)</p>
     <p>Fudan University</p>
     <p>Shanghai, China</p>
-    <p><a href="mailto:zyzheng24@m.fudan.edu.cn">zyzheng24@m.fudan.edu.cn</a></p>
 
 social: true # includes social icons at the bottom of the page
 announcements:
@@ -40,10 +40,3 @@ I am an Eng.D. student in the [CODA-PD](https://coda-team.github.io/coda-pd.gith
 - Open-source EDA flows and OpenROAD-based research
 - AI and agentic optimization for physical design
 - Reproducible benchmarking and evaluation
-
-## Contact
-
-- Primary email: [zyzheng24@m.fudan.edu.cn](mailto:zyzheng24@m.fudan.edu.cn)
-- Secondary email: [zhiyuzheng7@gmail.com](mailto:zhiyuzheng7@gmail.com)
-- ORCID: [0009-0004-4026-7057](https://orcid.org/0009-0004-4026-7057)
-- Zhihu: [secret-base-80](https://www.zhihu.com/people/secret-base-80)
