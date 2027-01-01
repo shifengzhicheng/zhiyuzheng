@@ -227,6 +227,25 @@ html {
   }
 }
 
+// Profile photo and bio details settle gently, with a subtle lift on hover
+.about-page .profile figure img {
+  transition:
+    transform var(--dur-2) var(--ease-out),
+    box-shadow var(--dur-2) var(--ease-out);
+}
+
+.about-page .profile figure:hover img {
+  transform: translateY(-2px);
+}
+
+.about-page .profile .more-info p {
+  transition: color var(--dur-2) var(--ease-out);
+}
+
+.about-page .clearfix > h2:hover::after {
+  width: 4.25rem;
+}
+
 // Leave print, keyboard focus and reduced-motion content visible immediately.
 @media screen and (prefers-reduced-motion: no-preference) {
   .js [data-reveal]:not(.is-revealed):not(:focus-within) {

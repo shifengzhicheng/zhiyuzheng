@@ -16,12 +16,17 @@
   }
 
   var groups = [
+    ".about-page .clearfix > *",
     ".publications ol.bibliography",
-    ".news tbody",
+    ".about-page .news tbody",
     ".projects > .container > .row",
     ".post-list",
   ];
-  var singles = [".about-page .social"];
+  var singles = [
+    ".about-page .post-header",
+    ".about-page .profile",
+    ".about-page .social",
+  ];
   var nodes = [];
 
   groups.forEach(function (selector) {
@@ -38,6 +43,7 @@
 
   singles.forEach(function (selector) {
     document.querySelectorAll(selector).forEach(function (el) {
+      if (el.hasAttribute("data-reveal")) return;
       el.setAttribute("data-reveal", "");
       nodes.push(el);
     });
