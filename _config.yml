@@ -254,7 +254,7 @@ jekyll-archives:
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
 
-display_tags: ["openroad", "reproducibility", "cad", "physical-design"]
+display_tags: ["ai", "eda", "engineering"]
 display_categories: []
 
 # -----------------------------------------------------------------------------

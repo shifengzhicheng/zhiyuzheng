@@ -2,12 +2,9 @@
 layout: post
 title: "当回答触手可得，未来最稀缺的资源是理解和信任"
 date: 2026-12-25 00:00:00 +0800
-description: "从两件热闹事聊聊 AI、EDA 与流片前的那点犹豫"
 tags:
-  - ai-programming
+  - ai
   - eda
-  - research
-  - reflection
 published: true
 ---
 

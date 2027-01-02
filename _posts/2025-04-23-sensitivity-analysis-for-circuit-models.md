@@ -3,7 +3,7 @@ layout: post
 title: Sensitivity Analysis in Analog Circuits
 date: 2025-04-23 00:00:00+0800
 description: Notes on linear and nonlinear circuit sensitivity analysis, from MNA-based perturbation formulas to large-change DC cases such as open and short conditions.
-tags: [circuit-modeling, sensitivity-analysis, analog]
+tags: [eda]
 ---
 
 # Sensitivity Analysis in Analog Circuits

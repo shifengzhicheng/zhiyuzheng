@@ -5,10 +5,8 @@ date: 2026-12-10 00:00:00 +0800
 last_modified_at: 2026-12-22 11:05:00 +0800
 description: "用 T3 Code 串联多 Agent 与跨设备工作流"
 tags:
-  - ai-programming
-  - research
-  - workflow
-  - reflection
+  - ai
+  - engineering
 published: true
 ---
 
